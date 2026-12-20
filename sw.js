@@ -1,5 +1,5 @@
 // غيّر رقم النسخة مع كل تحديث للموقع عشان الكاش القديم يتمسح
-const VER = 'zektra-v4';
+const VER = 'zektra-v5';
 const SHELL = ['./', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'university_logo.png'];
 
 self.addEventListener('install', e => {
