@@ -6,7 +6,7 @@ const IPHONE = /iPhone/.test(navigator.userAgent);
 if (!IPHONE) { document.getElementById('block').classList.add('on'); document.getElementById('splash').remove(); }
 
 /* ===== إعدادات ===== */
-const API_BASE = location.hostname.endsWith('github.io') ? 'https://zektra-api.duckdns.org' : '';   // GitHub Pages: الدومين الثابت. غير كده: نفس الدومين
+const API_BASE = location.hostname.endsWith('github.io') ? 'https://desktop-c5n5hss.tailcb0913.ts.net/' : '';   // GitHub Pages: الدومين الثابت. غير كده: نفس الدومين
 const REFRESH_MS = 20000;
 const FP = '<svg class="logo" viewBox="0 0 24 24" fill="none" stroke="#1A237E" stroke-width="1.6" stroke-linecap="round"><path d="M12 11v3a6 6 0 0 1-1 3M8 14a4 4 0 0 1 8 0M5 12a7 7 0 0 1 14 0v2M3 9a10 10 0 0 1 18 0M16 21a9 9 0 0 0 1-4M8 20a12 12 0 0 0 1-5"/></svg>';
 const $ = s => document.querySelector(s);
